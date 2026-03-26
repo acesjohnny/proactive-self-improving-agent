@@ -1,0 +1,13 @@
+{
+  "skill": "proactive-self-improving-agent",
+  "version": 1,
+  "activated_at": null,
+  "phase": "calibration",
+  "default_schedule": "weekly",
+  "user_override": null,
+  "soul_promotion_requires_manual_approval": true,
+  "review_requires_confirmation": true,
+  "allow_unattended_review": false,
+  "skip_count": 0,
+  "notes": "Weeks 1-6 weekly, week 7 to month 12 monthly, after month 12 quarterly by default."
+}
