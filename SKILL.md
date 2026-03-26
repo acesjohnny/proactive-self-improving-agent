@@ -1,6 +1,6 @@
 ---
 name: proactive-self-improving-agent
-description: Proactive, guarded self-improvement for OpenClaw agents. Capture corrections, preferences, errors, decisions, and working-state details into local learning files; schedule reflection reminders; review patterns over time; and selectively promote stable learnings into memory and workspace guidance with explicit human confirmation. Use when designing or operating an agent that should get better over time without automatically rewriting its core personality or taking unauthorized external actions.
+description: Proactive, guarded self-improvement for OpenClaw agents. Capture corrections, repeated errors, stable preferences, decisions, and working-state details into local learning files; schedule reflection reminders; review patterns over time; and selectively promote durable learnings into memory and workspace guidance with explicit human confirmation. Use when designing or operating an agent that should improve through an ongoing learning-and-review process, including local capture, reminder-based review, and human-approved rule promotion. Do not use for ordinary one-off preference memory alone.
 ---
 
 # Proactive Self-Improving Agent
@@ -25,7 +25,7 @@ The agent must not:
 ## Operating model
 
 ### 1. Capture
-When the user corrects the agent, states a preference, defines a recurring rule, or highlights an error, record it into `.learnings/`.
+When the user corrects the agent, states a stable preference, defines a recurring rule, or highlights a repeated or meaningful error, record it into `.learnings/`.
 
 Default categories:
 - `errors`
@@ -137,6 +137,7 @@ If the folder does not exist, initialize it with `scripts/init_learnings.sh`.
 - Read `references/review-cadence.md` when you need the full reminder cadence and snooze/skip policy.
 - Read `references/spec.md` when you need the fuller product rationale, command surface, or data-model context.
 - Read `references/examples.md` when you need concrete examples of capture and promotion decisions.
+- Read `references/trigger-regression-tests.md` after changing the skill description or trigger wording and you want a fast trigger-boundary regression check.
 - Read `references/acceptance-checklist.md` when validating the skill before internal rollout or wider release.
 
 ## Implementation notes
